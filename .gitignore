@@ -1,9 +1,9 @@
-# Obsidian - персональные настройки
+# Obsidian - personal settings
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/hotkeys.json
 
-# Obsidian - кэш
+# Obsidian - cache
 .obsidian/cache
 
 # OS
