@@ -1,0 +1,12 @@
+# Obsidian - персональные настройки
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/hotkeys.json
+
+# Obsidian - кэш
+.obsidian/cache
+
+# OS
+.DS_Store
+Thumbs.db
+.trash/
